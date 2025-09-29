@@ -1,0 +1,358 @@
+/* Reset e fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f3f2ef;
+    color: #1c1c1c;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #e6e6e6;
+    height: 56px;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-left,
+.navbar-center {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    background-color: #0a66c2;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 4px 6px;
+    border-radius: 4px;
+    margin-right: 12px;
+    line-height: 1;
+}
+
+.search-box {
+    background-color: #eef3f8;
+    border-radius: 4px;
+    padding: 0 8px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0 8px;
+    font-size: 14px;
+    width: 260px;
+}
+
+.navbar-center {
+    margin-left: 20px;
+    height: 100%;
+    flex-grow: 1;
+    justify-content: flex-start;
+    max-width: 900px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #666;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+    height: 100%;
+    text-align: center;
+    position: relative;
+    gap: 2px;
+}
+
+.nav-item:hover {
+    color: #000;
+}
+
+.nav-item.active {
+    color: #000;
+}
+
+.nav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+    right: 12px;
+    height: 2px;
+    background-color: #0a66c2;
+    border-radius: 2px;
+}
+
+.nav-item.small-text {
+    font-size: 10px;
+    color: #999;
+    padding: 0 8px;
+}
+
+.premium-link {
+    color: #b24d00;
+}
+
+/* Layout principal */
+.main-content-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 24px 0;
+    max-width: 1128px;
+    margin: 0 auto;
+}
+
+.profile-main {
+    flex-basis: 74%;
+    min-width: 500px;
+}
+
+.profile-sidebar {
+    flex-basis: 26%;
+    min-width: 250px;
+}
+
+/* Cartões */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #e0dfdc;
+    margin-bottom: 16px;
+    padding: 24px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Topo do perfil */
+.profile-header-card {
+    padding: 0;
+    position: relative;
+}
+
+/* Cover photo */
+.cover-photo {
+    height: 200px;
+    background-color: #c3c3c3;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+}
+
+/* Profile photo */
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #0073b1;
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    line-height: 120px;
+    border: 4px solid white;
+    position: absolute;
+    top: 140px; /* posição encostando na parte inferior da capa */
+    left: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Edit icon */
+.intro-edit-icon {
+    position: absolute;
+    top: 180px; /* alinhado com a foto */
+    right: 24px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    padding: 6px;
+    cursor: pointer;
+}
+
+/* Texto abaixo da foto */
+.profile-header-card h1 {
+    margin-top: 60px;
+    margin-left: 160px; /* espaço ao lado da foto */
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.profile-header-card .subtitle,
+.profile-header-card .location-contact {
+    margin-left: 160px;
+    margin-top: 6px;
+    font-size: 14px;
+    color: #666;
+}
+
+.contact-link {
+    color: #0a66c2;
+    text-decoration: none;
+}
+
+/* Botões principais */
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    margin-left: 160px;
+}
+
+.blue-btn {
+    background-color: #0a66c2;
+    color: white;
+    border: none;
+    padding: 0 16px;
+    height: 36px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.white-btn {
+    background-color: white;
+    color: #0a66c2;
+    border: 1px solid #0a66c2;
+    padding: 0 16px;
+    height: 36px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.white-btn.small-btn {
+    padding: 0 12px;
+    height: 32px;
+    font-size: 13px;
+}
+
+/* Seção de análise */
+.analysis-card .metrics-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.metric {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.metric i {
+    font-size: 20px;
+    color: #0a66c2;
+}
+
+.metric-value {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.metric-desc,
+.sub-desc {
+    font-size: 12px;
+    color: #888;
+}
+
+.divider {
+    height: 1px;
+    background-color: #ddd;
+    margin: 16px 0;
+}
+
+.analysis-link {
+    font-size: 13px;
+    color: #0a66c2;
+    text-decoration: none;
+}
+
+/* Experiência */
+.experience-card {
+    position: relative;
+}
+
+.close-icon {
+    position: absolute;
+    right: 16px;
+    top: 16px;
+    font-size: 16px;
+    color: #888;
+    cursor: pointer;
+}
+
+.experience-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.icon-placeholder {
+    font-size: 24px;
+    background-color: #f3f2ef;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.item-details p {
+    margin: 2px 0;
+}
+
+.item-company,
+.item-date {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Sidebar */
+.profile-info-card .info-item {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.info-item h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 13px;
+    color: #555;
+}
+
+.url-text {
+    word-break: break-all;
+}
+
+.edit-icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+}

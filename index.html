@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LinkedIn Clone</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="navbar-left">
+        <div class="logo">in</div>
+        <div class="search-box">
+            <input type="text" placeholder="Pesquisar">
+        </div>
+    </div>
+    <nav class="navbar-center">
+        <a href="#" class="nav-item active">
+            <i class="fa fa-home"></i>
+            Início
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa fa-user-friends"></i>
+            Minha rede
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa fa-briefcase"></i>
+            Vagas
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa fa-comment-alt"></i>
+            Mensagens
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa fa-bell"></i>
+            Notificações
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa fa-user"></i>
+            Eu
+        </a>
+        <a href="#" class="nav-item small-text">Para negócios</a>
+        <a href="#" class="nav-item small-text premium-link">Experimente Premium</a>
+    </nav>
+</header>
+
+<div class="main-content-wrapper">
+    <main class="profile-main">
+
+        <!-- Perfil topo -->
+        <section class="profile-header-card">
+            <div class="cover-photo"></div>
+            <div class="profile-photo">G</div>
+            <span class="edit-icon intro-edit-icon">✏️</span>
+
+            <h1>Gabriel De Oliveira</h1>
+            <p class="subtitle">Desenvolvedor Front-End</p>
+            <p class="location-contact">
+                Porto Alegre, Rio Grande do Sul, Brasil ·
+                <a href="#" class="contact-link">Informações de contato</a>
+            </p>
+
+            <div class="action-buttons">
+                <button class="blue-btn">Tenho interesse em...</button>
+                <button class="white-btn">Adicionar seção ao perfil</button>
+                <button class="white-btn">Aprimorar perfil</button>
+                <button class="white-btn">Recursos</button>
+            </div>
+        </section>
+
+        <!-- Análise -->
+        <section class="analysis-card card">
+            <h2>Análise</h2>
+            <p class="subtitle">Exibido apenas a você</p>
+            <div class="metrics-grid">
+                <div class="metric">
+                    <i class="fa fa-user"></i>
+                    <div>
+                        <div class="metric-value">0 visualizações do perfil</div>
+                        <div class="metric-desc">Atualize seu perfil para atrair visitantes.</div>
+                    </div>
+                </div>
+                <div class="metric">
+                    <i class="fa fa-chart-bar"></i>
+                    <div>
+                        <div class="metric-value">0 impressão das publicações</div>
+                        <div class="metric-desc">
+                            Comece uma publicação para aumentar o engajamento.<br/>
+                            <span class="sub-desc">Últimos 7 dias</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="divider"></div>
+            <a href="#" class="analysis-link">Exibir todas as análises →</a>
+        </section>
+
+        <!-- Experiência -->
+        <section class="experience-card card">
+            <span class="close-icon">✖</span>
+            <h2>Experiência</h2>
+            <p class="subtitle">
+                Destaque suas conquistas e receba até 2x mais visualizações do perfil e conexões
+            </p>
+            <div class="experience-item">
+                <div class="icon-placeholder">💼</div>
+                <div class="item-details">
+                    <p>Cargo</p>
+                    <p class="item-company">Empresa</p>
+                    <p class="item-date">2023 - o momento</p>
+                </div>
+            </div>
+            <button class="white-btn small-btn">Adicionar experiência</button>
+        </section>
+
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="profile-sidebar">
+        <div class="profile-info-card card">
+            <div class="info-item">
+                <h3>Idioma do perfil</h3>
+                <span class="edit-icon">✏️</span>
+                <p>Português</p>
+            </div>
+            <div class="info-item">
+                <h3>Perfil público e URL</h3>
+                <span class="edit-icon">✏️</span>
+                <p class="url-text">www.linkedin.com/in/gabriel-de-oliveira-b13779387</p>
+            </div>
+        </div>
+    </aside>
+</div>
+
+</body>
+</html>
